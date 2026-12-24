@@ -19,7 +19,7 @@ The repository follows the six domains of the CCNA 200-301 v1.1 exam.
 
 Each domain has two directories:
 
-- **`labs/`**: original labs, one folder per topic, with the working Packet Tracer file, a short write-up, device configurations, and verification output.
+- **`labs/`**: original Packet Tracer labs, named by topic.
 - **`flashcards/`**: Anki decks for spaced repetition, named by course day and topic (`day-NN-topic.apkg`).
 
 Course-provided Anki decks and lab files are not included here. They can be downloaded from the official links below.
