@@ -1,0 +1,38 @@
+# Private study tracking
+/private/
+
+# Third-party course materials (kept locally, not redistributed)
+*.apkg
+*.colpkg
+*.pkt
+*.pka
+
+# Labs built from scratch can be published: name them *-custom.pkt
+!*-custom.pkt
+
+# Purchased practice exams
+practice-exams/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+
+# Temporary and system files
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
