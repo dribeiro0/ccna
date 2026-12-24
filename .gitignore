@@ -1,12 +1,9 @@
 # Private study tracking
 /private/
 
-# Third-party course materials (kept locally, not redistributed)
+# Course flashcard decks (kept locally)
 *.apkg
 *.colpkg
-
-# Course labs (day-NN files, completed or not) stay local
-**/labs/day-*
 
 # Purchased practice exams
 practice-exams/
