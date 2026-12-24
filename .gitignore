@@ -5,9 +5,8 @@
 *.apkg
 *.colpkg
 
-# Untouched course starter files (completed and original labs are tracked)
-*-starter.pkt
-*-starter.pka
+# Course labs (day-NN folders) stay local; original labs are tracked
+**/labs/day-*/
 
 # Purchased practice exams
 practice-exams/

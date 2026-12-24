@@ -1,6 +1,6 @@
 # CCNA
 
-Working Cisco Packet Tracer labs from my preparation for the Cisco Certified Network Associate (CCNA 200-301) exam. I use this repository to practice configuring, verifying, and troubleshooting networks, and to document that work as I go.
+Original Cisco Packet Tracer labs from my preparation for the Cisco Certified Network Associate (CCNA 200-301) exam. I use this repository to practice configuring, verifying, and troubleshooting networks, and to document that work as I go.
 
 ## Exam domains
 
@@ -19,10 +19,10 @@ The repository follows the six domains of the CCNA 200-301 v1.1 exam.
 
 Each domain has two directories:
 
-- **`labs/`**: one folder per lab (`day-NN-topic/` for labs that follow the course, `topic/` for my own), with the Packet Tracer file, a short write-up, device configurations, and verification output.
-- **`flashcards/`**: Anki decks for spaced repetition, named the same way (`day-NN-topic.apkg`).
+- **`labs/`**: original labs, one folder per topic, with the working Packet Tracer file, a short write-up, device configurations, and verification output.
+- **`flashcards/`**: Anki decks for spaced repetition, named by course day and topic (`day-NN-topic.apkg`).
 
-Course-provided Anki decks and untouched lab starter files are not included here. They can be downloaded from the official links below.
+Course-provided Anki decks and lab files are not included here. They can be downloaded from the official links below.
 
 ## Technologies
 
