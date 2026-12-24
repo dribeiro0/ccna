@@ -1,6 +1,6 @@
 # CCNA
 
-Original Cisco Packet Tracer labs from my preparation for the Cisco Certified Network Associate (CCNA 200-301) exam. I use this repository to practice configuring, verifying, and troubleshooting networks, and to document that work as I go.
+Completed Cisco Packet Tracer labs from my preparation for the Cisco Certified Network Associate (CCNA 200-301) exam. I use this repository to practice configuring, verifying, and troubleshooting networks, and to document that work as I go.
 
 ## Exam domains
 
@@ -19,10 +19,12 @@ The repository follows the six domains of the CCNA 200-301 v1.1 exam.
 
 Each domain has two directories:
 
-- **`labs/`**: original Packet Tracer labs, named by topic.
+- **`labs/`**: completed Packet Tracer labs. Files named `day-NN-topic.pkt` are my completed versions of labs from the Jeremy's IT Lab course.
 - **`flashcards/`**: Anki decks for spaced repetition, named by course day and topic (`day-NN-topic.apkg`).
 
-Course-provided Anki decks and lab files are not included here. They can be downloaded from the official links below.
+The course's Anki decks are not included here. They can be downloaded, along with the original lab files, from the official links below.
+
+Completed course units and labs are tracked in [`progress.md`](progress.md).
 
 ## Technologies
 
@@ -32,7 +34,7 @@ Course-provided Anki decks and lab files are not included here. They can be down
 
 ## Credits
 
-My primary study resource is the free CCNA course by **Jeremy's IT Lab**. The original lectures, flashcards, and lab files belong to their creator.
+My primary study resource is the free CCNA course by **Jeremy's IT Lab**. Jeremy designed the `day-NN` labs, including their topologies and instructions; the completed work in them is mine. The original lectures, flashcards, and lab files belong to him.
 
 - [Jeremy's IT Lab on YouTube](https://www.youtube.com/@JeremysITLab)
 - [Official course files](https://jitl.jp/ccna-drive)
