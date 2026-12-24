@@ -4,11 +4,10 @@
 # Third-party course materials (kept locally, not redistributed)
 *.apkg
 *.colpkg
-*.pkt
-*.pka
 
-# Labs built from scratch can be published: name them *-custom.pkt
-!*-custom.pkt
+# Untouched course starter files (completed and original labs are tracked)
+*-starter.pkt
+*-starter.pka
 
 # Purchased practice exams
 practice-exams/
