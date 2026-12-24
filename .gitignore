@@ -5,8 +5,8 @@
 *.apkg
 *.colpkg
 
-# Course labs (day-NN folders) stay local; original labs are tracked
-**/labs/day-*/
+# Course labs (day-NN files and folders, completed or not) stay local
+**/labs/day-*
 
 # Purchased practice exams
 practice-exams/
