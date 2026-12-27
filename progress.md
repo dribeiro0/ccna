@@ -10,3 +10,6 @@ Course: [Jeremy's IT Lab CCNA](https://www.youtube.com/@JeremysITLab). Labs are 
 | 2026-12-24 | 04 | Intro to the CLI | Completed | Completed |
 | 2026-12-24 | 05 | Ethernet LAN Switching (Part 1) | Completed | None |
 | 2026-12-24 | 06 | Ethernet LAN Switching (Part 2) | Completed | Completed |
+| 2026-12-27 | 07 | IPv4 Addressing (Part 1) | Completed | None |
+| 2026-12-27 | 08 | IPv4 Addressing (Part 2) | Completed | Completed |
+| 2026-12-27 | 09 | Switch Interfaces | Completed | In progress |
