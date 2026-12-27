@@ -15,3 +15,4 @@ Course: [Jeremy's IT Lab CCNA](https://www.youtube.com/@JeremysITLab). Labs are 
 | 2026-12-27 | 09 | Switch Interfaces | Completed | Completed |
 | 2026-12-27 | 10 | IPv4 Header | Completed | None |
 | 2026-12-27 | 11 | Static Routing | Completed | Completed |
+| 2026-12-27 | 12 | Life of a Packet | Completed | Completed |
