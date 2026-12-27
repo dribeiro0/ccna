@@ -13,4 +13,4 @@ Course: [Jeremy's IT Lab CCNA](https://www.youtube.com/@JeremysITLab). Labs are 
 | 2026-12-27 | 07 | IPv4 Addressing (Part 1) | Completed | None |
 | 2026-12-27 | 08 | IPv4 Addressing (Part 2) | Completed | Completed |
 | 2026-12-27 | 09 | Switch Interfaces | Completed | Completed |
-| 2026-12-27 | 11 | Static Routing | In progress | Configuring: completed; Troubleshooting: to do |
+| 2026-12-27 | 11 | Static Routing | Completed | Completed |
